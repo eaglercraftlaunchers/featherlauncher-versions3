@@ -11,5 +11,7 @@ Used by [FeatherLauncher](https://eaglercraftlaunchers.github.io/featherlauncher
 | `chromium-26.2-live-mods` | Chromium 26.2 Live Mods, by the Chromium Client team | 69 MB |
 | `1.18.2-wasm` | Eaglercraft 1.18.2 (WASM) | 191 MB |
 | `1.18.2-js` | Eaglercraft 1.18.2 (JS) | 208 MB |
+| `1.19.4-u1-wasm` | Eaglercraft 1.19.4 U1 (WASM), one plain page | 80 MB |
+| `1.19.4-u1-js` | Eaglercraft 1.19.4 U1 (JS) | 58 MB |
 
-1.18.2 is prepared with `scripts/prepare-1-18-2.py` instead. It is also in Eaglercraft Nexus.
+1.18.2 is prepared with `scripts/prepare-1-18-2.py` instead, and 1.19.4 U1 with `scripts/prepare-1-19-4.py`. Both are also in Eaglercraft Nexus.
