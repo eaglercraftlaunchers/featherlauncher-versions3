@@ -13,6 +13,7 @@ Used by [FeatherLauncher](https://eaglercraftlaunchers.github.io/featherlauncher
 | `1.18.2-js` | Eaglercraft 1.18.2 (JS) | 208 MB |
 | `1.19.4-u1-wasm` | Eaglercraft 1.19.4 U1 (WASM), one plain page | 80 MB |
 | `1.19.4-u1-js` | Eaglercraft 1.19.4 U1 (JS) | 58 MB |
+| `26.4.1-wasm` | Eaglercraft 26.4.1 (WASM), by [q13x](https://eaglercraft.q13x.com/), a page with its files next to it, made with `scripts/prepare-26-4-1.py`. No music | 135 MB |
 | `wispcraft-1.21.11-wasm` | Eaglercraft 1.21.11 with Wispcraft and HeroBot (WASM), one plain page, made with `scripts/prepare-1-21-11-wispcraft.py` | 49 MB |
 
 1.18.2 is prepared with `scripts/prepare-1-18-2.py` instead, and 1.19.4 U1 with `scripts/prepare-1-19-4.py`. Both are also in Eaglercraft Nexus.
